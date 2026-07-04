@@ -30,7 +30,7 @@ if(isset($_POST['submit'])){
         if($stmt){
             mysqli_stmt_bind_param($stmt,"sss",$username,$password,$confirm_password);
             if(mysqli_stmt_execute($stmt)){
-                $_SESSION['message'] = "Employee Added Successfully";
+                $_SESSION['message'] = "Registration Successful";
                 header("Location: " . $_SERVER['PHP_SELF']);
                 exit();
             }else{
