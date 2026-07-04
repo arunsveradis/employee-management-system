@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body {
+    background-color: #f3f4f6; 
+}
+.head{
+    height: 60px;
+    background-color: #1e293b;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.head .title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 400px;
+}
+.title div{
+    font-weight: 600;
+    font-size: 25px;
+    letter-spacing: 0.5px;
+}
+.link-border{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 315px;
+    width: 545px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); 
+    margin-top: 80px;
+    background: #ffffff;
+}
+.link{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+.link button{
+    padding: 14px 35px;
+    border: none;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2);
+    transition: all 0.2s ease-in-out;
+}
+.link button.Register {
+    background-color: #0f172a;
+    box-shadow: 0 4px 6px rgba(15, 23, 42, 0.2);
+}
+.link button:hover {
+    transform: translateY(-2px); 
+    filter: brightness(1.15);
+}
